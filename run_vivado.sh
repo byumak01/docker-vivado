@@ -1,5 +1,7 @@
 #!/bin/bash
 
+xhost +local:docker
+
 docker run -it --rm \
     --privileged \
     --shm-size=4g \
